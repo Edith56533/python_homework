@@ -1,0 +1,31 @@
+#Task 
+import logging
+logger = logging.getLogger(__name__+ "_parameter_log")
+logger.setLevel(logging.INFO)
+logger.addHandler(logging.FileHandler("./decorator.log", "a"))
+
+def logger_decorator(func):
+    def wrapper(*args, **kwargs):
+        logger.info(f"function: {func.__name__}")
+        logger.info(f"positional parameters: {args if args else 'none'}")
+        logger.info(f"keyword parameters: {kwargs if kwargs else 'none'}")
+        result = func(*args, **kwargs)
+        logger.info(f"return: {result}")
+        return result
+    return wrapper
+
+@logger_decorator
+def say_hello():
+    print ("Hello, World!")
+
+@logger_decorator
+def positional_function(*args):
+    return True
+
+@logger_decorator
+def keyword_function(**kwargs):
+    return logger_decorator
+
+say_hello()
+positional_function(1, 2, 3)
+keyword_function(a=1, b=2, c=3)
