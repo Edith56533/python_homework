@@ -53,7 +53,7 @@ print(clean_data)
 clean_data["Age"] = pd.to_numeric(clean_data["Age"], errors='coerce')
 print(clean_data)
 
-clean_data["Salary"] = clean_data["Salary"].replace('["unknown", "n/a"]', pd.NA)
+clean_data["Salary"] = clean_data["Salary"].replace(["unknown", "n/a"], pd.NA)
 clean_data["Salary"] = pd.to_numeric(clean_data["Salary"], errors='coerce') 
 print(clean_data)
 
