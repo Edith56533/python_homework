@@ -1,0 +1,23 @@
+Sections restricted for Crawling:
+    -Wikipedia restricts several areas including
+        /w/
+        /api/
+        /trap/
+        Special:
+    -It also restricts certain administrative and discussion areas
+        deletion discussion
+        copyright problem pages
+        arbitration pages
+        spam-related pages 
+        some user/maintenance pages
+
+Rules for certain user agents
+    -For bots like MJ12bot, WebCopier, HITTrack, wget, etc.
+        completely blocked with Disallow:/
+    -Smushbot is not completely disallowed
+        must use a crawl delay of 5 seconds
+    -Wikipedia's and certain API related paths
+        some specific allowances
+
+Reflection
+    -A robots.txt file tells web crawlers which parts of a website they may or may not access while also providing rules for particular bots.Following the ethical scraping rules stated by a website's ownert prevents excessive traffic and potential server overload. 

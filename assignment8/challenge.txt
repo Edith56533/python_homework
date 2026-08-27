@@ -1,0 +1,3 @@
+One challenge was identifying the correct HTML elements for the library results. I used the developer tools to insoect the DOM and tested the selectors one by one until title, author, and format/year showed up accurately. 
+
+Anither challenge was fixing Python indentation errors while building the scraping loops. It was resolved by using the find_elements() for authors, joining multiple names with semicolons, and making sure the statements in each loop aligned.
